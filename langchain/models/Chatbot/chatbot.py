@@ -14,8 +14,8 @@ while True:
     if user_input == 'exit':
         break
     result = model.invoke(chat_history)
-    chat_history.append(AIMessage(content=result.text))
-    print("AI: ",result.text)
+    chat_history.append(AIMessage(content=result.content))
+    print("AI: ",result.content)
 
 
-print(chat_history)
+# print(chat_history)

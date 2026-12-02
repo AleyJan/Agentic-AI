@@ -8,7 +8,7 @@ model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
 
 result = model.invoke("what is the capital of Pakistan?")
 
-print(result.text)
+print(result.content)
 
 
 
