@@ -11,7 +11,7 @@
 
 # model = ChatGoogleGenerativeAI(model='gemini-3.5-flash-lite')
 
-# structured_model = model.with_structured_output(Review)
+# structured_model = model.with_structured_output(Review,method='json_schema')
 
 
 # result = structured_model.invoke("I dog was playing in puddle, suddenly fell on face straight into the puddle")
