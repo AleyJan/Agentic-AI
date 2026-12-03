@@ -4,3 +4,5 @@ langchain-core
 google-generativeai
 python-dotenv
 
+streamlit
+gandalf #for graphs
