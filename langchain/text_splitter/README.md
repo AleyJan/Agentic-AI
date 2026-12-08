@@ -77,3 +77,5 @@ Choosing the right method depends on what data type you start with:
    python document_structure_base.py
    python semantic_base.py
    ```
+online text splitter:
+https://chunkviz.up.railway.app/

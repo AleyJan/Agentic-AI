@@ -1,8 +1,28 @@
+# Core LangChain & LCEL
 langchain
 langchain-core
+langchain-classic
+langchain-community
+langchain-text-splitters
+langchain-experimental
 
-google-generativeai
+# Google Gemini Integration
+langchain-google-genai
+
+# Document Loaders & Parsers
+pypdf
+langchain-pymupdf4llm
+beautifulsoup4
+
+# Vector Stores & Local Embeddings
+langchain-chroma
+chromadb
+faiss-cpu
+langchain-huggingface
+sentence-transformers
+
+# Environment, UI & Graph Visualization
 python-dotenv
-
+pydantic
 streamlit
-gandalf #for graphs
+grandalf
