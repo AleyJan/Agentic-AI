@@ -1,0 +1,3 @@
+read docs in whatsapp message
+check/evaluate that when doc loader loads a doc,
+whether its structure is consistent or not
